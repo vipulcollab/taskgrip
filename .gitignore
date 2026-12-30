@@ -1,0 +1,32 @@
+# Generated dataset (re-create with: python run.py --stage dataset)
+data/
+grasp_dataset/
+
+# Training / evaluation outputs
+checkpoints/
+runs/
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Colab / Jupyter
+.ipynb_checkpoints/
+
+# Experiment tracking (MLflow)
+mlruns/
+mlruns.db
+mlartifacts/
+
+# Your own photos / derived datasets (real_photos tool, notebook runs)
+photos/
+data_*/
+checkpoints_*/
+outputs_*/
+results/
+results.zip
